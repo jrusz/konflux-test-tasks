@@ -2,6 +2,12 @@
 
 <!-- Format guidelines: https://keepachangelog.com/en/1.1.0/#how -->
 
+## 0.3
+
+### Changed
+
+- Fail the TaskRun when an image scan command fails or returns empty output, allowing PipelineTask retries to rerun the whole task.
+
 ## 0.2
 
 ### Added
